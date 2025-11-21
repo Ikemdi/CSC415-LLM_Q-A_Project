@@ -8,7 +8,7 @@ API_KEY = "AIzaSyBLrocI2uShDWLbaVnPvjKQVvvbh_bet6c"
 
 # Configure the API
 genai.configure(api_key=API_KEY)
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-pro')
 
 
 def preprocess_input(text):
